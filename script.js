@@ -18,7 +18,7 @@ document.querySelector('.btn.check').addEventListener('click', function () {
     document.querySelector('.message').textContent = 'No Number 😒';
     // Player Wins
   } else if (guess === secretNumber) {
-    document.querySelector('.message').textContent = 'Correct Number 👌';
+    document.querySelector('.message').textContent = 'אמא של טמיר👌';
     document.querySelector('body').style.backgroundColor = '#60b347';
     document.querySelector('.number').style.width = '30rem';
     document.querySelector('.number').textContent = secretNumber;
